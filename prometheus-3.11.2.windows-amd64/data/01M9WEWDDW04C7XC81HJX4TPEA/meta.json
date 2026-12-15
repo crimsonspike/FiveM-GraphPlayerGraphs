@@ -1,0 +1,18 @@
+{
+	"ulid": "01M9WEWDDW04C7XC81HJX4TPEA",
+	"minTime": 1797314401767,
+	"maxTime": 1797321600000,
+	"stats": {
+		"numSamples": 403680,
+		"numFloatSamples": 403680,
+		"numSeries": 841,
+		"numChunks": 3364
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01M9WEWDDW04C7XC81HJX4TPEA"
+		]
+	},
+	"version": 1
+}
