@@ -152,4 +152,5 @@ if __name__ == "__main__":
     print(f"  API       :  {API_URL}")
     print(f"  Cache TTL :  {CACHE_TTL}s")
     print(f"  Servers   :  {len(SERVERS)}\n")
+    print(f"  This is Ai Coded slop quality is not garenteed\n")
     HTTPServer(("0.0.0.0", PORT), MetricsHandler).serve_forever()
